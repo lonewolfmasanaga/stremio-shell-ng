@@ -1,3 +1,12 @@
+> This branch is upstream `stremio-shell-ng` v5.0.23 plus a fix for
+> streams dying/auto-skipping on transient network errors, plus a
+> couple of small server-lifecycle bugs. See the
+> [release](https://github.com/lonewolfmasanaga/stremio-shell-ng/releases/tag/v5.0.23-fixed)
+> for a prebuilt installer, or commit [`dfb442a`](https://github.com/lonewolfmasanaga/stremio-shell-ng/commit/dfb442a)
+> for the actual diff (it's the only commit here that isn't upstream).
+> Unsigned build, so SmartScreen will complain on first run - that's
+> expected for an unsigned indie build, not a red flag.
+
 ## Stremio shell: new gen
 
 A Windows-only shell using WebView2 and MPV
